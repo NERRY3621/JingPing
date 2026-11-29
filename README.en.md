@@ -15,6 +15,8 @@ It does not re-pack or modify other apps. Accessibility is enough for basic use;
 
 > ⭐ If it saves you a few ads, please [star the repo](https://github.com/NERRY3621/JingPing/stargazers). It is free, ad-free, and has no network permission.
 
+[▶ Watch the 12-second demo](https://nerry3621.github.io/JingPing/screenshots/jingping-demo.mp4)
+
 ## Features
 
 | Feature | What it does | Needs |

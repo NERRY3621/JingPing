@@ -23,6 +23,13 @@
 
 > ⭐ **如果净屏帮你少看了几次开屏，去 GitHub 点个 Star**，让更多人看到这个项目。免费、无广告、不联网。
 
+<p align="center">
+  <a href="https://nerry3621.github.io/JingPing/screenshots/jingping-demo.mp4">
+    <img src="docs/screenshots/demo-poster.png" width="280" alt="12 秒演示">
+  </a><br>
+  <sub>▶ 12 秒演示 · Canvas 逐帧绘制 + JCodec 编码 · 无声</sub>
+</p>
+
 ---
 
 ## 为什么是净屏

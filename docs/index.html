@@ -186,6 +186,9 @@
   .disclaimer{font-size:10px;color:var(--dim);line-height:1.8;margin-top:18px;max-width:900px}
 
   .btn-star{border-color:var(--amber);color:var(--amber)}
+  .video-frame{max-width:420px;margin:0 auto;background:var(--ink);border:1px solid var(--ink);padding:8px;box-shadow:12px 12px 0 rgba(166,125,72,.14)}
+  .video-frame video{width:100%;display:block;background:#080A08;border:1px solid #4A463C}
+  .video-caption{display:flex;justify-content:space-between;gap:8px;padding:8px 2px 0;color:#C9C2B4;font-family:monospace;font-size:9px;letter-spacing:.06em}
   .btn-star:hover{background:var(--amber);color:var(--paper)}
   .demo-pair{display:grid;grid-template-columns:1fr 34px 1fr;gap:12px;align-items:center}
   .demo-card{margin:0;background:#171713;border:1px solid var(--ink);padding:8px}
@@ -253,6 +256,7 @@
       <span class="brand-text"><b>净屏</b><span>RHINE LAB / AD GUARD</span></span>
     </a>
     <nav class="nav">
+      <a href="#demo-video">演示</a>
       <a href="#features">功能</a>
       <a href="#shots">界面</a>
       <a href="#start">安装</a>
@@ -308,6 +312,25 @@
           <div class="stat"><b>3</b><span>无障碍 · Root/Shizuku · LSPosed</span></div>
           <div class="stat"><b>12s</b><span>开屏扫描窗口</span></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo-video">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">00 / LIVE DEMO</div>
+          <h2>12 秒看完</h2>
+        </div>
+        <p>不是录屏：这条短片由 Canvas 逐帧绘制，JCodec 直接编码成 MP4。广告页、自动点击、状态页和三种方式都在里面。</p>
+      </div>
+      <div class="video-frame">
+        <video controls preload="metadata" poster="screenshots/demo-poster.png"
+               src="screenshots/jingping-demo.mp4">
+          你的浏览器不支持 HTML5 视频，请<a href="screenshots/jingping-demo.mp4">直接下载 MP4</a>。
+        </video>
+        <div class="video-caption"><span>JINGPING / DEMO</span><span>720×1280 · 12s · NO AUDIO</span></div>
       </div>
     </div>
   </section>
